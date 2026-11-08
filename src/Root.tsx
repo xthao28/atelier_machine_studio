@@ -4,6 +4,10 @@ import { EP01_MANIFEST } from "../episodes/ep01-xuna-evolution.script";
 import { AmComponentSheet, SHEET_HEIGHT, SHEET_WIDTH } from "./compositions/AmComponentSheet";
 import { AmProjectRevealVertical, PROJECT_REVEAL_SCENE } from "./compositions/AmProjectRevealVertical";
 import {
+  REEL01_MASTER_DURATION_FRAMES,
+  Reel01MasterReveal,
+} from "./compositions/Reel01MasterReveal";
+import {
   REEL01_DURATION_FRAMES,
   Reel01TwinExperiment,
 } from "./compositions/Reel01TwinExperiment";
@@ -31,6 +35,22 @@ const XunaEp01Preview = () => (
 
 export const RemotionRoot = () => (
   <>
+    <Composition
+      id="Reel01MasterRevealVI"
+      component={() => <Reel01MasterReveal locale="vi" />}
+      durationInFrames={REEL01_MASTER_DURATION_FRAMES}
+      fps={60}
+      width={vertical.width}
+      height={vertical.height}
+    />
+    <Composition
+      id="Reel01MasterRevealEN"
+      component={() => <Reel01MasterReveal locale="en" />}
+      durationInFrames={REEL01_MASTER_DURATION_FRAMES}
+      fps={60}
+      width={vertical.width}
+      height={vertical.height}
+    />
     <Composition
       id="Reel01TwinExperimentVI"
       component={() => <Reel01TwinExperiment locale="vi" />}

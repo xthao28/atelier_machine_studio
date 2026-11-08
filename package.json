@@ -9,6 +9,8 @@
     "ds:build": "tsx scripts/build-design-system.ts",
     "ds:sheet": "remotion still src/index.ts AmComponentSheet out/am-component-sheet.png --scale=0.5",
     "qa:episode": "tsx scripts/verify-episode.ts",
+    "render:master:vi": "remotion render src/index.ts Reel01MasterRevealVI out/reel01-master-reveal-vi.mp4",
+    "render:master:en": "remotion render src/index.ts Reel01MasterRevealEN out/reel01-master-reveal-en.mp4",
     "render:reel01:vi": "remotion render src/index.ts Reel01TwinExperimentVI out/reel01-twin-experiment-vi.mp4",
     "render:reel01:en": "remotion render src/index.ts Reel01TwinExperimentEN out/reel01-twin-experiment-en.mp4",
     "render:reveal": "remotion render src/index.ts AmProjectRevealVertical out/am-project-reveal-9x16.mp4",
